@@ -6,7 +6,7 @@
   --panel: #ffffff;
   --surface: #f4f6f9;
   --line: #d4dce6;
-  --accent: #8f2954;
+  --accent: #f36621;
   --secondary: #0f6e61;
   --gold: #b4690e;
   font-family: "DM Sans", "Segoe UI", sans-serif;
@@ -28,18 +28,18 @@ a { color: inherit; }
   background: var(--surface);
 }
 .app[data-deck="communication"] {
-  --accent: #8f2954;
+  --accent: #f36621;
   --secondary: #0f6e61;
   --gold: #b4690e;
   --paper: #ffffff;
   --ink: #111c2d;
   --muted: #334155;
   --panel: #ffffff;
-  --line: #d9d2e3;
+  --line: #e6dbd3;
 }
 .app[data-deck="responsibility"] {
   --accent: #0f6e61;
-  --secondary: #b8581d;
+  --secondary: #f36621;
   --gold: #1e40af;
   --paper: #ffffff;
   --ink: #111c2d;
@@ -161,11 +161,11 @@ a { color: inherit; }
 }
 .topic-chip:hover { color: var(--ink); background: #f1f5f9; }
 .topic-chip[aria-current="true"] {
-  color: var(--accent);
-  background: #f8f5f9;
+  color: #c2490d;
+  background: #fff7f2;
   border-color: var(--accent);
 }
-.app[data-deck="responsibility"] .topic-chip[aria-current="true"] { background: #f0f8f6; }
+.app[data-deck="responsibility"] .topic-chip[aria-current="true"] { color: #0f6e61; background: #f0f8f6; }
 
 .stage {
   position: relative;
@@ -217,7 +217,7 @@ a { color: inherit; }
   content: "";
 }
 @keyframes arrive { from { opacity: .75; transform: translateX(8px); } to { opacity: 1; transform: translateX(0); } }
-.slide.responsibility::before { background: linear-gradient(180deg, #b8581d, #0f6e61 56%, #1e3a5f); }
+.slide.responsibility::before { background: linear-gradient(180deg, #f36621, #0f6e61 56%, #1e3a5f); }
 
 .slide-header, .slide-footer { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 12px; }
 .eyebrow { margin: 0; color: var(--accent); font-size: .92rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
@@ -335,11 +335,11 @@ a { color: inherit; }
   font-weight: 700;
   line-height: 1.4;
 }
-.communication .takeaway { background: #f6eff4; border-left-color: var(--accent); }
+.communication .takeaway { background: #fff7f2; border-left-color: var(--accent); }
 
 /* Practice Scenarios */
 .scenario { display: grid; grid-template-columns: .92fr 1.08fr; gap: 18px; align-items: stretch; }
-.scenario-box { padding: 24px; background: #f8f5fa; border: 1.5px solid #d9cde3; border-radius: 14px; }
+.scenario-box { padding: 24px; background: #fff8f3; border: 1.5px solid #f5d0bc; border-radius: 14px; }
 .scenario-box h2 { margin: 0 0 10px; color: var(--accent); font-family: Manrope, sans-serif; font-size: 1.55rem; }
 .scenario-box p { margin: 0; color: #1e293b; font-size: 1.2rem; line-height: 1.48; }
 .responsibility .scenario-box { background: #f3f7f6; border-color: #c5dad6; }

@@ -648,7 +648,7 @@ function renderSlide(slide, index, total) {
   const isCover = slide.type === "cover";
   const heading = isCover || slide.type === "closing" ? "" : `<div class="slide-heading"><h1>${escapeHtml(slide.title)}</h1>${slide.intro ? `<p>${escapeHtml(slide.intro)}</p>` : ""}</div>`;
   return `<article class="slide ${activeDeck} ${slide.type === "cover" ? "cover-slide" : ""} ${slide.type === "closing" ? "closing-slide" : ""}" aria-label="Slide ${index + 1} of ${total}">
-    <header class="slide-header"><p class="eyebrow">${escapeHtml(slide.section)}</p><span class="timing">${escapeHtml(slide.duration)}</span></header>
+    <header class="slide-header"><p class="eyebrow">${escapeHtml(slide.section)}</p></header>
     <main class="slide-main">${heading}${renderBody(slide)}</main>
     <footer class="slide-footer"><span>${String(index + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}</span></footer>
   </article>`;
